@@ -7,7 +7,8 @@
       "Bash(cd \"D:/work_space/ai_project/todo/client\" && npm create vite@latest . -- --template vue-ts 2>&1)",
       "Bash(cd \"D:/work_space/ai_project/todo/client\" && npm install -D electron electron-builder concurrently wait-on 2>&1)",
       "Bash(cd \"D:/work_space/ai_project/todo/client\" && npm install cross-env 2>&1)",
-      "Bash(cd \"D:/work_space/ai_project/todo/client\" && npx vite build 2>&1)"
+      "Bash(cd \"D:/work_space/ai_project/todo/client\" && npx vite build 2>&1)",
+      "Bash(rustc:*)"
     ]
   }
 }
